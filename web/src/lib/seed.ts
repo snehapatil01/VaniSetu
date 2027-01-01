@@ -1,4 +1,4 @@
-import content from '@content/lessons.json'
+import content from "../../../docs/content/lessons.json";
 import { encryptJson, makePin, newDataKey } from './crypto'
 import { db, setMeta } from './db'
 import { BASE } from './store'
