@@ -7,7 +7,7 @@ A teacher speaks or taps Hindi; VaniSetu shows it to Class 1–3 children as Ho,
 text and audio, takes their doubts back to the teacher, and generates bilingual worksheets,
 flashcards and quizzes. It is an installable PWA that keeps working with no network.
 
-**Live demo:** https://alexm2025.github.io/VaniSetu/ (press **डेमो देखें / Try the Demo**; best in Chrome)
+**Live demo:** https://vanisetu-omega.vercel.app/ (press **डेमो देखें / Try the Demo**; best in Chrome)
 
 ## Run it
 
@@ -125,4 +125,4 @@ Set `VITE_API_URL` in the host's environment to use a deployed server.
 
 ## Team
 
-Prathik Tikare � Sneha Patil � Manjunath Sarur
+Prathik Tikare � Sneha Patil � Manjunath Sarur
