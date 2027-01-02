@@ -1,7 +1,7 @@
 # VaniSetu — समझो, सीखो
 
 AI-powered vernacular pedagogy and real-time translation for mother-tongue primary education.
-Smart India Hackathon 2026 · Problem Statement **SIH26042** · Smart Education · Team **JustWeMet** (ID 119072).
+Built by **Team Quantum Minds** — Prathik Tikare, Sneha Patil, and Manjunath Sarur.
 
 A teacher speaks or taps Hindi; VaniSetu shows it to Class 1–3 children as Ho, Mundari or Santali
 text and audio, takes their doubts back to the teacher, and generates bilingual worksheets,
